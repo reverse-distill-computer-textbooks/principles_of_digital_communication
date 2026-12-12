@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 232" role="img" aria-labelledby="t d">
+<title id="t">Three reconstructions for a six-point training histogram</title>
+<desc id="d">Values negative six and negative five share their midpoint; values negative one, zero, one share reconstruction zero. High value eight has a separate reconstruction.</desc>
+<rect width="590" height="232" fill="#edf6f8" rx="14"/>
+<path d="M35 151h520" stroke="#395f67" stroke-width="2"/>
+<path d="M159 57v113M368 57v113" stroke="#59757a" stroke-width="2" stroke-dasharray="4 5"/>
+<g fill="#326e95"><rect x="52" y="139" width="12" height="12"/><rect x="83" y="139" width="12" height="12"/><rect x="207" y="101" width="12" height="50"/><rect x="238" y="71" width="12" height="80"/><rect x="269" y="101" width="12" height="50"/><rect x="486" y="131" width="12" height="20"/></g>
+<g fill="#a24729"><circle cx="74" cy="158" r="6"/><circle cx="244" cy="158" r="6"/><circle cx="492" cy="158" r="6"/></g>
+<g font-family="sans-serif" fill="#143039" text-anchor="middle"><text x="295" y="32" font-size="20">One reconstruction per cell</text><text x="74" y="190">−5.5</text><text x="244" y="190">0</text><text x="492" y="190">8</text><text x="295" y="215" font-size="13">Bars are sample weights; dots are reconstructions.</text></g>
+</svg>

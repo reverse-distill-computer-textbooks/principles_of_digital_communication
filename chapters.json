@@ -1,0 +1,52 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01-digital-system-boundaries.md",
+    "title": "1. Designing around a digital interface",
+    "part": "Coding the source"
+  },
+  {
+    "file": "chapters/02-lossless-source-codes.md",
+    "title": "2. Lossless coding for discrete observations",
+    "part": "Coding the source"
+  },
+  {
+    "file": "chapters/03-quantizer-design.md",
+    "title": "3. Quantizing numerical sources",
+    "part": "Coding the source"
+  },
+  {
+    "file": "chapters/04-representing-waveforms.md",
+    "title": "4. Representing source and channel waveforms",
+    "part": "Waveforms and channels"
+  },
+  {
+    "file": "chapters/05-signal-space-geometry.md",
+    "title": "5. Signal spaces and projection geometry",
+    "part": "Waveforms and channels"
+  },
+  {
+    "file": "chapters/06-channels-modulation-and-demodulation.md",
+    "title": "6. From data symbols to channel waveforms and back",
+    "part": "Waveforms and channels"
+  },
+  {
+    "file": "chapters/07-random-processes-and-noise.md",
+    "title": "7. Modeling receiver noise with random processes",
+    "part": "Noise, detection and wireless"
+  },
+  {
+    "file": "chapters/08-detection-and-code-decisions.md",
+    "title": "8. Decisions, redundancy, and decoding",
+    "part": "Noise, detection and wireless"
+  },
+  {
+    "file": "chapters/09-changing-wireless-links.md",
+    "title": "9. Digital links with propagation, motion, and fading",
+    "part": "Noise, detection and wireless"
+  }
+]
